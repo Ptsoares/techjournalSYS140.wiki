@@ -1,0 +1,4 @@
+## Troubleshooting:
+- After connecting to VPN, settings needed to be reconfigured to allow access to Command Prompt. Because of an update, when toggling "Windows Key"+"X", the menu displays Power Shell instead. By entering the computer settings, then "Personalization", proceeding through the "Taskbar" option, a toggle switch allows Power Shell to be replaced with Command Prompt.
+- I was unable to capture the top ribbon which identifies the VM via the Snipping Tool, so I instead took a photo of my screen.
+- On 9/4 I received an error message when attempting to connect to the VPN (After troubleshooting and adjustment of settings this issue was resolved).
