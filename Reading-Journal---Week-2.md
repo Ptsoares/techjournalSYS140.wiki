@@ -1,0 +1,42 @@
+## Processor Overview:
+# Also known as Central Processing Unit (CPU)
+# Used for calculations, instructions, and input or output operations
+### 
+## Processor Basics:
+# Processors operate in gigahertz (GHz).
+# “Register Size is the number of bits the processor can process at one time”
+# CPU’s currently use 128 or 64 bit processor registers
+# Binary notation is carried around via “Buses”, with the number of internal data buses being proportional to the word size (so usually 64 or 128 internal data bus lines in modern computers)
+# Arithmetic Logic Unit (ALU) is used to perform calculations and comparisons
+# Processors use separate buses, called pipelines, which are intended to increase the speed of the computer.
+# Options to improve speed are increasing the clock speed of the CPU, add steps to make them more manageable, or increase the number of pipelines.
+### 
+## Cache:
+# Registers are high speed memory storage found within a processing unit
+# Cache memory allows the CPU to access data quickly and efficiently
+# Followed in terms of speed is the motherboard RAM, then the hard drive
+# Efficiency is improved by more cache memory, but the best way to be efficient is to have all parts working together and meet the requirements.
+### 
+## Clocking:
+# Clocking is controlled by the motherboard and is used for the movement of bits in and out of the processor.
+# As technology advances the number of times data is sent to the CPU during a clock cycle increases.
+### 
+## Graphics Processing Unit (GPU):
+# Most new computers have the option of integrating the GPU within the CPU which is fast and efficient.
+# GPU’s may either share RAM or have a different memory block, and the same is true with Caches.
+### 
+## Processor Cooling:
+# Energy consumption and heat result from the use of the processor, so turning off (or slowing down) parts of the processor which aren’t being used is a basic first step to cooling.
+# There are multiple methods used for cooling processors:
+- Heat Sinks are pieces of metal that transfer the heat away from the processor and are blown out of the computer.
+- Fans. This is pretty self explanatory I think, also blowing air out of the computer.
+- Thermal paste can be used to disperse heat uniformly, and is found on heat sinks and/or processors.
+- Liquid cooling achieves a similar outcome to the heat sinks, which is redistributing the heat away from the processor so it can be blown out of the computer.
+- Vapor cooling undergoes phase changing to cool the processor.
+- Heat pipes are similar to heat sinks, as they too are metal being used to redirect heat away from the processor.
+# If a cooling system doesn’t rely on a fan it is considered “passive”
+### 
+## Chipsets:
+# “Chips working in conjunction with the processor are called a chipset”
+# Control some aspects of the computer such as the type of certain chips or their capacity. Examples are RAM chips, USB port configuration, and the motherboard memory.
+# Chipsets are usually underneath a heat sink, and are integrated into the motherboard.
