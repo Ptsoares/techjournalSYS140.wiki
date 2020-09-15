@@ -40,3 +40,12 @@
 - “Chips working in conjunction with the processor are called a chipset”
 - Control some aspects of the computer such as the type of certain chips or their capacity. Examples are RAM chips, USB port configuration, and the motherboard memory.
 - Chipsets are usually underneath a heat sink, and are integrated into the motherboard.
+
+## Guiding Questions:
+- The chapter portrays pipelines as a unquestioned benefit, but can you think of any downsides to pipelining, or any scenarios where pipelining may not be effective?
+
+Changing the structure of the pipeline to break tasks into smaller pieces may improve the speed and performance, but I believe this may make it more difficult to store all of the data in cache storage for the fastest recovery time by the CPU. This may result in part of the process being stored in the RAM as opposed to the cache, and breaking up where data is may create issues. Not to mention the more you break apart the data the greater likelihood that something may not reconstruct properly. I find corrupted files to be common, this may be the result of having information separated and reassembled too much, even if all of the data is stored in the same form of memory. I am not sure if this hypothesis is very accurate, but I do believe breaking up data may affect the quality in some form when it is reconstructed later on.
+
+- Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
+
+Apart from my schoolwork, I tend to use my computer primarily for streaming and gaming. Both of these experiences are improved with better speeds. If I am already paying for access to entertainment, it would be better to pay for a faster experience than a cheaper, slower, alternative. If you were to primarily use your computer for storage, say of photos or documents, a cheaper option may be sufficient, even at the expense of slower response.
