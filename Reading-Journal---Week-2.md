@@ -49,3 +49,8 @@ Changing the structure of the pipeline to break tasks into smaller pieces may im
 - Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
 
 Apart from my schoolwork, I tend to use my computer primarily for streaming and gaming. Both of these experiences are improved with better speeds. If I am already paying for access to entertainment, it would be better to pay for a faster experience than a cheaper, slower, alternative. If you were to primarily use your computer for storage, say of photos or documents, a cheaper option may be sufficient, even at the expense of slower response.
+
+# Bibliography:
+
+  Schmidt, Cheryl A. Complete A+ Guide to IT Hardware and Software: A CompTIA A+ Core 1 (220-1001) and CompTIA A+ Core 2 (220-1002) Textbook. 8th ed., Pearson IT Certification, 2019, https://learning.oreilly.com/library/view/complete-a-guide/9780135291542/ch03.xhtml.
+
