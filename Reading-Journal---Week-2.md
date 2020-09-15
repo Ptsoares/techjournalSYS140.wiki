@@ -1,7 +1,7 @@
 ## Processor Overview:
 - Also known as Central Processing Unit (CPU)
 - Used for calculations, instructions, and input or output operations
-### 
+
 ## Processor Basics:
 - Processors operate in gigahertz (GHz).
 - “Register Size is the number of bits the processor can process at one time”
@@ -10,21 +10,21 @@
 - Arithmetic Logic Unit (ALU) is used to perform calculations and comparisons
 - Processors use separate buses, called pipelines, which are intended to increase the speed of the computer.
 - Options to improve speed are increasing the clock speed of the CPU, add steps to make them more manageable, or increase the number of pipelines.
-### 
+
 ## Cache:
 - Registers are high speed memory storage found within a processing unit
 - Cache memory allows the CPU to access data quickly and efficiently
 - Followed in terms of speed is the motherboard RAM, then the hard drive
 - Efficiency is improved by more cache memory, but the best way to be efficient is to have all parts working together and meet the requirements.
-### 
+
 ## Clocking:
 - Clocking is controlled by the motherboard and is used for the movement of bits in and out of the processor.
 - As technology advances the number of times data is sent to the CPU during a clock cycle increases.
-### 
+
 ## Graphics Processing Unit (GPU):
 - Most new computers have the option of integrating the GPU within the CPU which is fast and efficient.
 - GPU’s may either share RAM or have a different memory block, and the same is true with Caches.
-### 
+
 ## Processor Cooling:
 - Energy consumption and heat result from the use of the processor, so turning off (or slowing down) parts of the processor which aren’t being used is a basic first step to cooling.
 # There are multiple methods used for cooling processors:
@@ -35,7 +35,7 @@
 - Vapor cooling undergoes phase changing to cool the processor.
 - Heat pipes are similar to heat sinks, as they too are metal being used to redirect heat away from the processor.
 - If a cooling system doesn’t rely on a fan it is considered “passive”
-### 
+
 ## Chipsets:
 - “Chips working in conjunction with the processor are called a chipset”
 - Control some aspects of the computer such as the type of certain chips or their capacity. Examples are RAM chips, USB port configuration, and the motherboard memory.
