@@ -11,6 +11,8 @@
 - Processors use separate buses, called pipelines, which are intended to increase the speed of the computer.
 - Options to improve speed are increasing the clock speed of the CPU, add steps to make them more manageable, or increase the number of pipelines.
 
+Processors are essential to the functions of a computer, because without them data cannot be moved or calculated successfully. Processors effectively act as the brain of the computer, and things such as RAM and Cache are reliant on the processor to be effective.
+
 ## Cache:
 - Registers are high speed memory storage found within a processing unit
 - Cache memory allows the CPU to access data quickly and efficiently
@@ -35,6 +37,8 @@
 - Vapor cooling undergoes phase changing to cool the processor.
 - Heat pipes are similar to heat sinks, as they too are metal being used to redirect heat away from the processor.
 - If a cooling system doesn’t rely on a fan it is considered “passive”
+
+Cooling the processor is extremely important because without it the computer would overheat and malfunction on a regular basis. There are many ways to cool a processor, each with varying levels of effectiveness and efficiency.
 
 ## Chipsets:
 - “Chips working in conjunction with the processor are called a chipset”
