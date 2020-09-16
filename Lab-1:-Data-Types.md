@@ -36,7 +36,7 @@ EBCDIC is the “Extended Binary Coded Decimal Interchange Code”, used 8 bit n
 Decimal: f=16, so ff=16+16=32; 
 in binary: 
 ff broken into f and f. F in binary is 10000, ff is 0b1000010000
-### 
+
 ## 9. 	Convert the network mask 255.255.255.128 to hexadecimal. Ignore the dots. (4 points)
 
 255,255,255,128/16 = 15,953,453,445.5
