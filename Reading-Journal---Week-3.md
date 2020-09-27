@@ -89,3 +89,87 @@ The central processing unit is used for user programs, but also system ones. Whe
 * Ex. Parity vs. Non-parity: Parity does error checks while non-parity does not.
 * Memory modules can sometimes use more than one memory feature.
 # Windows Disk Caching:
+## Virtual Memory
+* Again, virtual memory is utilizing space in the hard drive in a way that would typically be used as RAM.
+* There are benefits to virtual memory, especially when it comes to managing big applications and multitasking.
+* The amount of memory used on the hard drive is capable of changing depending on the requirements of the system.
+## Paging file:
+* Is that space in the hard drive used as RAM.
+* In the windows operating system it is beneficial to have lots of space in the hard drive for virtual memory.
+* If looking at 32-bit windows, the virtual memory has 4GB of space for an address with half being shared with the system, and half for a specific application.
+* The size of the memory is a block of 4KB, which is the size of a page.
+* The operating system will always want to use RAM for an application, as it is faster than hard drive access. Pages themselves can be "swapped" in and out of a nonpermanent file.
+* Applications have their own individual memory space, so that they may be access reliably via an address. 
+* The process for Windows in 64-bit is slightly different in its allocation of storage, but the overall concept is roughly similar.
+# Monitoring Memory Usage in Windows
+* There are options in the Windows task manager which display the memory usage and CPU usage.
+* Each field has a purpose, and a corresponding description:
+### Total Physical Memory
+* How much RAM is on the computer.
+### Cached Physical Memory
+* What pages are capable of being written onto disk and become accessible.
+### Available Physical Memory
+* Both of the above combined for application usage.
+### Free Physical Memory
+* How much physical RAM is available.
+### Paged Kernel Memory
+* Memory useable by applications which can be copied to a paging file to allow for more RAM space.
+### Nonpaged Kernel Memory
+* Memory which is only useable by the OS and stays within RAM.
+### Handles
+* How many resources being handled by the OS
+### Threads
+* How many objects are inside processes which are running, and executing instructions.
+### Processes
+* A program which is actively being run.
+### Up Time
+* A clock recording the length of time a system has been running.
+### Commit (GB)
+* An image of the number of requests for virtual memory.
+* This can be used to determine if more RAM is needed, by looking at if the commit data is greater than the total physical memory.
+## Redesigned Task Manager
+* The newer task managers have different labels for finding information, however the data itself represents the same things.
+* The newer task manager has labels called:
+### In Use
+* How much memory is being used at the moment.
+### Modified
+* Data held by memory which must be moved onto the drive before that location in the memory may be used alternatively.
+### Standby
+* How much cached memory there is which is not being used.
+### Free
+* How much memory is able to be used still.
+### Available
+* How much physical memory is available for application and/or OS use.
+### Committed
+* Two numerical values: Amount of memory that is needed, and the amount of memory available.
+### Cached
+* Memory space which should be written onto disk so it may become available, and currently unused cached data.
+### Paged Pool
+* Memory specific to OS function and drivers that is capable of being written onto disk.
+### Non-Paged Pool
+* Memory used for the same purposes as above, but is not capable of being written onto disk.
+### Speed
+* How fast the RAM chips are.
+### Slots Used
+* The total number of memory slots and the amount that are being used for modules.
+### Form Factor
+* What kind of module is used in a computer, ex. DIMM.
+### Hardware Reserved
+* Memory with the specific purpose of drivers and firmware, in other words it cannot be used for any other purpose.
+# Flash Memory
+* Is a solid state form of memory, meaning it upholds data even without power.
+* Seen as an alternative to BIOS chips.
+* Commonly used to store the Operating System.
+* Solid State Drives are an example of something which uses flash memory.
+* It needs to be neither refreshed or have a consistent power supply.
+## USB Drives
+* Currently have a maximum storage of 256GB, however greater capacity is expected.
+* After connection the flash drives are given a letter drive on the device.
+
+***
+
+# Questions to Consider:
+## Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision?
+I believe that flash memory is very convenient, however because of the current storage size restrictions, they can only hold so much. I think that once the storage capacity improves, flash memory will be superior in the long run because of its speed and convenience. I have used USB drives to store file information, and they provide quick access to information, and make it easy to transfer data from a computer to another machine, especially if the other machine does not have modern tools such as Bluetooth or nearby sharing for data transfer, and the other ports are outdated. USB-A ports are common, and thus have a more universal appeal to consumers as well.
+## Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?
+Before I had my own computer my family shared a laptop for various purposes, from work to entertainment. I really enjoyed playing videogames, however the computer itself did not have the best memory and this made the game and other processes run very slowly. It was not feasible to continue playing games on the computer because the framerate was so poor it was not enjoyable. Ultimately I solved the problem by having myself and the family invest in a new communal computer, as the one we were using was very outdated and was becoming less useful for even everyday tasks. Now that we have a newer computer, there are more options available to improve storage capacity and not overwhelm the memory. Because the issue became exceedingly worse on the old computer the problem was obviously the amount of memory the game was taking up, and all of the other applications and cache storage on the device. Even after clearing some caches and uninstalling unused applications, the issue persisted.
