@@ -64,14 +64,41 @@
 4. Windows OS kernel - loads more drivers, some services start, and some policies are put into place before the login is available to the user.
 * An important note: different computers can be partitioned in a different manner, which means that it is not always consistent.
 ## Recovery Console
-* 
+* The recovery console has a number of tools available to troubleshoot issues and restore information when possible.
+* The System Restore tool is used to go back to a previous version or a system before an update which caused the system to stop booting.
+* System Image Recovery is used to restore pieces of the hard drive via a backup source like a DVD or other hard drive.
+* Startup Repair goes through system files and looks to fix broken files or files which have disappeared. It can be used more than one time if there is more than one issue.
+* Command Prompt is accessible through the Recovery Console as well.
+* Startup Settings has similar options to the Advanced Boot Options menu which is discussed in the following section.
+* "Go Back to the Previous Build" is a limited time downgrade option to revert to a previous version of the OS.
+* Windows Memory Diagnostics is used to look at RAM and see if that is what is causing the system to not boot. This should only have to happen once.
+* The prompt "Invalid Boot Disk" should cause you to look for a proper OS, if there are any viruses, or that the BIOS settings are correctly configured.
+* There are a few commands which are useful to use after use of the Startup Repair selection:
+1. bootrec /fixmbr is a command which writes a usable version of the MBR to a partition.
+2. bootrec /fixboot is used if the sector responsible for the boot is corrupted, or the sector was replaced with a non-Windows one, etc.
+3. bootrec /scanos is used if the Windows OS is installed on a computer but it is not found on the Boot Manager page, and it looks through each disk for any version of Windows.
+### System Restore
+* A system may not boot following the installation of hard/software. Using System Restore reverts the system back to a usable point so that installation can be repeated or alternative solutions can be applied. 
+* System Restore acts as a snapshot by backing up system files and is labelled as a _Restore Point_.
+* On Windows 10 System Restore is disabled by default, and can be enabled by going into the System Protection tab under the System Control Panel.
+1. Open _System Control Panel_, go into _System Protection_.
+2. Go to _Protection Settings_ and look to see if the system drive (C:) is on in the _Protection_ section.
+* If the System Restore is not on, it can be activated by doing the following:
+1. Go into _System Protection_ in _Protection Settings_ and choose the system drive.
+2. Hit _Configure_ and choose _Turn on System Protection_ and chose how much disk space may be used and then confirm.
 ## Advanced Boot Options/Startup Settings Menu
-* 
+* Used to troubleshoot issues when Windows boots improperly. This offers the last config which was good, and repair and recovery tools.
+* There are a number of safe modes available, debugging mode, the creation of logs while booting, repair tool access, and a Reboot option, among others.
+* Safe mode is useful because it can make it easier to locate issues as there is less to browse through to locate issues. By eliminating variables, the search field for errors will shrink dramatically.
 ## System Configuration Utility
 * Is also a command (msconfig), which is used to find issues regarding startup by isolating programs.
 * The GUI version of the command is safer than working in a terminal because the risk of deleting a file or other issues is more difficult to do.
 * The first tab, _General_, has a few startup selections which allow the computer to run all drivers and services or only the basic necessities.
 * One of the options is called _Selective Startup_, which allows the user to customize the amount of items/services are loaded upon startup.
+* The tab labelled _Boot_ is used to customize and control things such as the default OS used when booting the computer. There is an option titled _Safe Boot_ and it has multiple sub-options, such as starting with only the most important system services starting, or a number of filtered options. Examples include "Alternate Shell", "No GUI", and "OS Boot Information".
+* The _Advanced Options_ selection within the _Boot_ tab controls how many processors and how much memory is used to boot a system.
+* Other tabs include _Services_ and _Startup_, which can be helpful regarding boot problems. A good example is that a antivirus program runs as a service. By enabling and disabling services, issues can be better identified and it becomes easier to troubleshoot.
+* The _Tools_ tab can make it easy to locate and launch a variety of the utilities on the computer like Event Viewer and Programs, etc.
 ## Task Manager
 * Presents the user with apps in memory, apps which are currently running, and shows the usage of the CPU and details relating to the memory.
 * In Windows the _Process_ tab displays the applications which are running at the time.
