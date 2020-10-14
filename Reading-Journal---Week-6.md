@@ -1,1 +1,88 @@
-.
+# System Utilities
+## Introduction
+* System software used to maintain and manage different aspects of a computer, such as the programs or devices.
+* Some are built into the operating system.
+### Examples
+* Searching for, managing, and viewing files
+* Uninstalling programs
+* Maintaining disks (defragment, cleaning, backing up, etc.)
+* Security applications (antivirus, theft protection, etc.)
+* Filtering content
+* Compressing files
+* General maintenance
+## File Manager
+* Everything related to managing files on a computer:
+* Displaying and organizing files so that they can be easily accessed.
+* Windows has "file explorers" to find content on a computer's file system.
+## Search Utility
+* Similar in nature to a search bar on an internet browser, the search utility uses the context you provide to find a specific file.
+## Image Viewer
+* Used to look at images and often can be used to edit photos which are stored on the computer.
+## Disk Cleanup
+* This utility searches for clutter on the disk which can be removed, whether it was a deleted file or an unnecessary one.
+## Uninstaller
+* Used to get rid of a program, and its use of program files. It takes these files off of the hard disk and files. Most OS's have an uninstaller.
+## Disk Defragmenter
+* Improves the access time to files by consolidating files which have been broken apart or fragmented.
+## Backup and Restore Utilities
+* Used to copy files or a disk onto another form of storage so that it is more protected from loss of information. Typically the copied information is compressed so that it doesn't use as much space. In order to access this information however, the files would need to be expanded again in order to be used properly.
+## Screen Saver
+* Acts as a timeout feature which turns on after periods of inactivity. Currently it is a helpful security and privacy feature, but was originally developed to prevent an old technology issue called "ghosting"
+## Personal Firewall
+* A security feature which searches for and stops unwanted access to a computer. It views all communications entering and leaving the computer, so that any potential threats can be seen.
+## Antivirus Programs
+* Used to mitigate the installation of bad programs onto the computer, by removing viruses located in any storage mediums or files.
+## File Compression
+* Used to make more room on a computer and enhance the performance as a result. By compressing files they can be uploaded and downloaded in less time. In order to use those files however, they need to be re-expanded to the original size, usually by using a program.
+## Media Player
+* Used to look at or listen to media on a device. Also may be used to organize and convert files, purchase and/or download other media, and transfer files.
+# Advanced Windows
+##  Computer Management Console
+* Contains tools to manage the computer.
+* Can be accessed on a Windows computer with "mmc" in the search bar.
+* There are a few primary sections: System Tools, Storage, and Services Applications.
+* Underneath these functions there are more utilities and tools to manage the computer.
+## Managing Services and Applications
+* There are often multiple options available, and commonly used are the Indexing Service, Services, WMI Control, and others.
+* The Services option provides the user with all the services on that computer.
+* Within this option the services can be controlled as long as it is as an administrator.
+* This same section has a  "recovery" tab to determine the cause of a failure.
+## Overview of the Windows Boot Process
+* After powering on, the computer finds an OS. How an OS is accessed can be through different pathways.
+###  Different boot methods:
+1. Internal hard drive position or fixed disk
+2. Optical Disk (ex. CD, DVD, etc.)
+3. External Hard Drive (ex. USB, eSATA drive)
+4. Network boot, which is a system booting from a shared image.
+* System volume: a partition in the drive with necessary files to load the OS.
+* Boot volume: partition/logical drive where the OS files are. (Can be on the same partition as the System volume)
+* System files, or startup files, are the files which load the OS.
+### Windows has four phases:
+1. Preboot - the BIOS is in charge of finding the OS and letting it load
+2. Windows boot manager finds and runs the Windows loader from within the appropriate partition.
+3. Windows OS loader - the Windows kernel uses certain drivers, so those are loaded.
+4. Windows OS kernel - loads more drivers, some services start, and some policies are put into place before the login is available to the user.
+* An important note: different computers can be partitioned in a different manner, which means that it is not always consistent.
+## Recovery Console
+* 
+## Advanced Boot Options/Startup Settings Menu
+* 
+## System Configuration Utility
+* Is also a command (msconfig), which is used to find issues regarding startup by isolating programs.
+* The GUI version of the command is safer than working in a terminal because the risk of deleting a file or other issues is more difficult to do.
+* The first tab, _General_, has a few startup selections which allow the computer to run all drivers and services or only the basic necessities.
+* One of the options is called _Selective Startup_, which allows the user to customize the amount of items/services are loaded upon startup.
+## Task Manager
+* Presents the user with apps in memory, apps which are currently running, and shows the usage of the CPU and details relating to the memory.
+* In Windows the _Process_ tab displays the applications which are running at the time.
+* The _Performance_ tab is responsible for displaying CPU utilization, disk usage, connectivity metrics, and things like Bluetooth, etc.
+* The _App History_ is used to show how many resources are being used by individual applications.
+* The _Startup_ tab is useful for seeing how different apps affect how long it takes for a computer to startup.
+* _Users_ provides information about who is logged onto the computer and the resources that they are using.
+* _Details_ provides more in-depth information regarding different running processes, and you can find the PID in this tab.
+* Finally, _Services_ shows you what programs are either running or not, but there are subcategories which show the programs not listed on the initial tab.
+# Guiding Questions:
+## Pick one of these tools available in the System Management console (Task Scheduler, Event Viewer, Shared Folders). Do you think you would find it useful when doing your day-to-day computing tasks? Why or why not?
+I believe that the Shared Folders tool is useful because it provides a way to troubleshoot if you have any issues accessing a certain file. I haven't used this feature before, however now that I know it's there I can see how there are times that it would be potentially useful and I will probably use it occasionally. I don't think any of these tools would necessarily be used on a daily basis by an average user, but if someone was working in IT or a computer related field I could see them using these tools with some frequency. 
+## What is the usefulness of a tool like Windows Task Manager? Have you ever used this tool in the past, and for what purposes?
+* Task manager is useful especially when facing issues or when you need to check the status of a app or service. You can identify if an app is using a large amount of CPU or memory, and this can be helpful when troubleshooting or just to figure out what is using more battery, etc. I have used this tool before to check if a service was running, before I learned how to do the same thing within the terminal.
