@@ -1,3 +1,10 @@
+# CIA Triad
+* 3D model broken into **Information Security Properties**, **Information States**, **Security Measures**.
+* CIA stands for **Confidentiality, Integrity, and Availability** (These make up the information security properties).
+* Information States is made up in processing and transmission, it is not static.
+* Security Measures are provided by the organization to mitigate risk.
+* For example, the security of discarded media.
+* Note: Helpful graphics are found here for later reference: https://docs.google.com/document/d/1piYbweITc2wzraI-uYJP5AoU7C-kDvq8_s3rdL41dvI/edit 
 # Internet Security
 ## Introduction
 * A system shouldn't connect to the internet if it doesn't have anti-virus and anti-malware software, browser applications, and the Operating System.
