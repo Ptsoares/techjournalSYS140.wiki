@@ -1,0 +1,2 @@
+# Automatic Updates
+This lab focused on the benefits of consistently updating your computer to mitigate security breaches, or patching. This was done by using the **Ninite** .exe program. All that needs to happen to update your applications after the initial installation of Ninite is to run the .exe file again, and it will install the program in its latest version. I did not face any troubleshooting issues with this lab.
