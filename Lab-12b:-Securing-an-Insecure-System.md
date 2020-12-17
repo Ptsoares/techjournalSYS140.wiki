@@ -3,4 +3,4 @@ The goal of this lab was to apply many of the techniques and lessons learned thr
 # Troubleshooting:
 Initially I had to troubleshoot installing VMware onto the computer, and using a free version of the software.
 Later into the lab I encountered issues with the "_file sharing_" portion of the lab, so I moved onto the next part that wasn't directly associated, and returned to it later on.
-My VM was not wanting to connect to the internet, which made it difficult to complete _Part 10: Installing Helpful Applications_.
+My VM was not wanting to connect to the internet, which made it difficult to complete _Part 10: Installing Helpful Applications_. I worked around this by using a different internet connection temporarily to complete the portion which required an internet connection, and then disconnected it again. I am not sure why there is an issue with the automatic bridging, it seems to be formatted correctly, and I researched another example of setting it up to automatically inherit the host device's network, which was already configured the same way.
